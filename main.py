@@ -1,6 +1,6 @@
 import os
 
-TEXT = "My grandmother's miso soup on the first cold night home: one spoonful and twenty years of being brave quietly sat down and rested."
+TEXT = "A gas-station onigiri at 3 a.m. after my first solo drive, eaten on the bonnet under sodium lights, tasting entirely of having made it."
 
 
 def main():
